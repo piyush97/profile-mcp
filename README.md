@@ -5,9 +5,10 @@ Piyush Mehta's GitHub profile, exposed as an [MCP](https://modelcontextprotocol.
 ## Endpoint
 
 ```
-POST https://profile-mcp.me-038.workers.dev/mcp   # Streamable HTTP
-GET  https://profile-mcp.me-038.workers.dev/health
+POST https://piyushmehta.com/mcp   # Streamable HTTP
 ```
+
+The canonical endpoint is served by [PiyushMehta.com](https://github.com/piyush97/PiyushMehta.com) (`src/pages/mcp.ts`, `src/utils/mcp/`); make changes there. The standalone Worker in this repo stays up as a legacy alternative: `https://profile-mcp.me-038.workers.dev/mcp` (liveness: `GET /health`).
 
 ## Tools
 
@@ -30,7 +31,7 @@ GET  https://profile-mcp.me-038.workers.dev/health
 **Claude Code / Codex / Cursor (remote):**
 
 ```json
-{ "mcpServers": { "piyush97": { "type": "http", "url": "https://profile-mcp.me-038.workers.dev/mcp" } } }
+{ "mcpServers": { "piyush97": { "type": "http", "url": "https://piyushmehta.com/mcp" } } }
 ```
 
 **Claude Desktop** (`claude_desktop_config.json` — same `mcpServers` shape, `type: "url"`).
