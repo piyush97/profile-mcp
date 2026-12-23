@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "profile-mcp",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-01-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "vars": {
+    "GITHUB_LOGIN": "piyush97",
+    "BLOG_RSS": "https://piyushmehta.com/rss.xml"
+  },
+  // Set the token once — it lifts the unauthenticated GitHub rate limit:
+  //   npx wrangler secret put GITHUB_TOKEN
+  "observability": { "enabled": true }
+}

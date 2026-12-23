@@ -1,0 +1,22 @@
+{
+  "name": "profile-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Talk to my work, not my bio \u2014 Piyush Mehta's GitHub profile as an MCP server on Cloudflare Workers.",
+  "scripts": {
+    "dev": "wrangler dev --port 8787",
+    "deploy": "wrangler deploy",
+    "test": "tsx test/run.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.0",
+    "wrangler": "^4.0.0"
+  }
+}
