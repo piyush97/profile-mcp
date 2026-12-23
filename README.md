@@ -5,8 +5,8 @@ Piyush Mehta's GitHub profile, exposed as an [MCP](https://modelcontextprotocol.
 ## Endpoint
 
 ```
-POST https://profile-mcp.<your-subdomain>.workers.dev/mcp   # Streamable HTTP
-GET  https://profile-mcp.<your-subdomain>.workers.dev/health
+POST https://profile-mcp.me-038.workers.dev/mcp   # Streamable HTTP
+GET  https://profile-mcp.me-038.workers.dev/health
 ```
 
 ## Tools
@@ -30,7 +30,7 @@ GET  https://profile-mcp.<your-subdomain>.workers.dev/health
 **Claude Code / Codex / Cursor (remote):**
 
 ```json
-{ "mcpServers": { "piyush97": { "type": "http", "url": "https://profile-mcp.<your-subdomain>.workers.dev/mcp" } } }
+{ "mcpServers": { "piyush97": { "type": "http", "url": "https://profile-mcp.me-038.workers.dev/mcp" } } }
 ```
 
 **Claude Desktop** (`claude_desktop_config.json` — same `mcpServers` shape, `type: "url"`).
