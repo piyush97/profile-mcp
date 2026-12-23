@@ -57,17 +57,45 @@ Codex may print that the server "may or may not require login". It does not.
 }
 ```
 
-### Windsurf
+### Pi
 
-`~/.config/devin/mcp_config.json`, or `%AppData%\devin\mcp_config.json` on Windows. Cascade's **Open MCP config file** action opens the right file. The editor's own MCP discovery reads `~/.codeium/windsurf/mcp_config.json` instead.
+```bash
+pi mcp add piyush97 --url https://piyushmehta.com/mcp
+pi mcp list
+```
+
+That writes a user-level entry to `~/.pi/agent/mcp.json` (add `-l` to write the project `.pi/mcp.json` instead). To edit by hand, use the standard `mcpServers` shape:
 
 ```json
 {
   "mcpServers": {
-    "piyush97": { "serverUrl": "https://piyushmehta.com/mcp" }
+    "piyush97": {
+      "url": "https://piyushmehta.com/mcp",
+      "description": "Piyush Mehta's repos, writing, decisions, and grounded answers — live from GitHub and piyushmehta.com."
+    }
   }
 }
 ```
+
+Run `/reload` after editing outside a session, or `/mcp` inside one to inspect the connection. Pi names the tools `mcp__piyush97__<tool>` (e.g. `mcp__piyush97__search_writing`).
+
+### OpenCode
+
+Add to `~/.config/opencode/opencode.json` (user-level) or `opencode.json` at the project root:
+
+```json
+{
+  "mcp": {
+    "piyush97": {
+      "type": "remote",
+      "url": "https://piyushmehta.com/mcp",
+      "enabled": true
+    }
+  }
+}
+```
+
+No auth is needed — the server is public and read-only. Run `opencode mcp list` to confirm the connection, then ask for anything the tools cover, e.g. "Use piyush97 to find Piyush's homelab notes."
 
 ### VS Code (GitHub Copilot)
 
